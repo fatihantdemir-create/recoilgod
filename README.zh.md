@@ -69,7 +69,7 @@ Windows 10 / 11 · 64-bit · 中文、English、Türkçe、Русский
 3. 输入 `/trial`，选择游戏（`cs2`、`delta`、`ab`、`apex`、`rust`），机器人会私信你一个 **3 小时密钥**。
 
 无需银行卡，无需注册。先试再买。
-套餐与支付页面在官网上：**[recoilgod.net/pay](https://recoilgod.net/pay)**
+套餐与支付页面在官网上：**[recoilgod.net](https://recoilgod.net)**
 
 ---
 
@@ -99,7 +99,6 @@ Windows 10 和 11，64 位。
 [Apex Legends](https://recoilgod.net/apex-legends) ·
 [Arena Breakout](https://recoilgod.net/arena-breakout) ·
 [Rust](https://recoilgod.net/rust) ·
-[价格](https://recoilgod.net/pay) ·
 [Discord](https://discord.gg/9gwkN55MkP) ·
 [YouTube](https://www.youtube.com/@RecoilGodgg)
 
