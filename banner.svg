@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="RecoilGod — recoil control assistant for FPS games">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080b18"/>
+      <stop offset="0.55" stop-color="#0c1026"/>
+      <stop offset="1" stop-color="#160a2e"/>
+    </linearGradient>
+    <radialGradient id="glowP" cx="0.82" cy="0.15" r="0.7">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowG" cx="0.1" cy="0.9" r="0.6">
+      <stop offset="0" stop-color="#00ff41" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#00ff41" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.65" stop-color="#e9d5ff"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="340" fill="url(#bg)"/>
+  <rect width="1280" height="340" fill="url(#glowP)"/>
+  <rect width="1280" height="340" fill="url(#glowG)"/>
+  <g stroke="#ffffff" stroke-opacity="0.05">
+    <path d="M0 60h1280M0 120h1280M0 180h1280M0 240h1280M0 300h1280"/>
+    <path d="M160 0v340M320 0v340M480 0v340M640 0v340M800 0v340M960 0v340M1120 0v340"/>
+  </g>
+
+  <g transform="translate(90,92)">
+    <rect x="0" y="0" width="76" height="76" rx="20" fill="#7c3aed"/>
+    <rect x="0" y="0" width="76" height="76" rx="20" fill="none" stroke="#c084fc" stroke-opacity="0.65" stroke-width="2"/>
+    <path d="M25 52 L38 24 L51 52" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M33 43 H43" stroke="#00ff41" stroke-width="7" stroke-linecap="round"/>
+
+    <text x="100" y="46" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="52" font-weight="800" fill="url(#txt)" letter-spacing="-1">RecoilGod</text>
+    <text x="100" y="72" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#9298ba" letter-spacing="3.2">RECOIL CONTROL · CALIBRATION</text>
+
+    <text x="0" y="128" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="27" font-weight="600" fill="#e6e8f7">Macro · Script · No Recoil — one tool for CS2, Delta Force,</text>
+    <text x="0" y="164" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="27" font-weight="600" fill="#e6e8f7">Apex Legends, Arena Breakout and Rust.</text>
+
+    <g transform="translate(0,200)">
+      <rect x="0" y="0" width="270" height="44" rx="22" fill="#a855f7"/>
+      <text x="135" y="29" text-anchor="middle" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="17" font-weight="800" fill="#ffffff">recoilgod.net</text>
+      <text x="292" y="29" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="16" font-weight="600" fill="#9298ba">Windows 10 / 11 · 3-hour free trial</text>
+    </g>
+  </g>
+
+  <circle cx="1210" cy="60" r="4" fill="#00ff41" opacity="0.9"/>
+  <circle cx="1140" cy="286" r="3" fill="#a855f7" opacity="0.9"/>
+</svg>
