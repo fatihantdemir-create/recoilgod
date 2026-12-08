@@ -1,7 +1,7 @@
 # RecoilGod — hazır tanıtım metinleri
 
 Bu dosya, `recoilgod.net` için kopyala-yapıştır tanıtım metinleri içerir.
-Her metin gerçek bilgiye dayanır (3 saat deneme, fiyatlar, 4 dil, desteklenen oyunlar).
+Her metin gerçek bilgiye dayanır (3 saat deneme, 4 dil, desteklenen oyunlar).
 
 **Sabit linkler**
 
@@ -13,7 +13,6 @@ Her metin gerçek bilgiye dayanır (3 saat deneme, fiyatlar, 4 dil, desteklenen 
 | Apex Legends | https://recoilgod.net/apex-legends |
 | Arena Breakout | https://recoilgod.net/arena-breakout |
 | Rust | https://recoilgod.net/rust |
-| Fiyatlar | https://recoilgod.net/pay |
 | Discord | https://discord.gg/9gwkN55MkP |
 | YouTube | https://www.youtube.com/@RecoilGodgg |
 
@@ -73,7 +72,6 @@ Arena Breakout and Rust.
 
 ▶ Website: https://recoilgod.net
 ▶ Free 3-hour trial (Discord): https://discord.gg/9gwkN55MkP
-▶ Pricing: https://recoilgod.net/pay
 ▶ More videos: https://www.youtube.com/@RecoilGodgg
 
 Pages:
@@ -94,7 +92,6 @@ ve kalibrasyon asistanı.
 
 ▶ Site: https://recoilgod.net
 ▶ 3 saat ücretsiz deneme (Discord): https://discord.gg/9gwkN55MkP
-▶ Fiyatlar: https://recoilgod.net/pay
 ```
 
 > İpucu: Açıklamadaki ilk link **dofollow** değilse bile trafik ve marka araması yaratır. Asıl SEO değeri, açıklamanın görünür olması ve videonun izlenmesidir.
