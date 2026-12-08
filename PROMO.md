@@ -12,7 +12,6 @@ Her metin gerçek bilgiye dayanır (3 saat deneme, 4 dil, desteklenen oyunlar).
 | Delta Force | https://recoilgod.net/delta-force |
 | Apex Legends | https://recoilgod.net/apex-legends |
 | Arena Breakout | https://recoilgod.net/arena-breakout |
-| Rust | https://recoilgod.net/rust |
 | Discord | https://discord.gg/9gwkN55MkP |
 | YouTube | https://www.youtube.com/@RecoilGodgg |
 
@@ -31,7 +30,7 @@ Video ID'leri
 ### Türkçe
 > Tepme kontrolü artık şansa bağlı değil.
 >
-> RecoilGod silah desenini ekrandan okur, CS2 · Delta Force · Apex · Arena Breakout · Rust için kalibrasyon yapmana yardım eder.
+> RecoilGod silah desenini ekrandan okur, CS2 · Delta Force · Apex · Arena Breakout için kalibrasyon yapmana yardım eder.
 >
 > 3 saat ücretsiz deneme → https://recoilgod.net
 > Videolar → https://www.youtube.com/@RecoilGodgg
@@ -39,7 +38,7 @@ Video ID'leri
 ### English
 > Recoil control shouldn't be luck.
 >
-> RecoilGod reads your weapon pattern from the screen and helps you calibrate it for CS2 · Delta Force · Apex · Arena Breakout · Rust.
+> RecoilGod reads your weapon pattern from the screen and helps you calibrate it for CS2 · Delta Force · Apex · Arena Breakout.
 >
 > Free 3-hour trial → https://recoilgod.net
 > Videos → https://www.youtube.com/@RecoilGodgg
@@ -47,7 +46,7 @@ Video ID'leri
 ### Русский
 > Контроль отдачи — не лотерея.
 >
-> RecoilGod считывает рисунок оружия с экрана и помогает его откалибровать для CS2 · Delta Force · Apex · Arena Breakout · Rust.
+> RecoilGod считывает рисунок оружия с экрана и помогает его откалибровать для CS2 · Delta Force · Apex · Arena Breakout.
 >
 > Бесплатный тест на 3 часа → https://recoilgod.net
 > Видео → https://www.youtube.com/@RecoilGodgg
@@ -55,7 +54,7 @@ Video ID'leri
 ### 中文
 > 压枪不该靠运气。
 >
-> RecoilGod 从屏幕读取武器弹道，帮助你在 CS2 · Delta Force · Apex · Arena Breakout · Rust 中完成校准。
+> RecoilGod 从屏幕读取武器弹道，帮助你在 CS2 · Delta Force · Apex · Arena Breakout 中完成校准。
 >
 > 免费试用 3 小时 → https://recoilgod.net
 > 视频 → https://www.youtube.com/@RecoilGodgg
@@ -68,7 +67,7 @@ Her videonun açıklamasına bunu koy — ilk 2 satır kritik:
 
 ```
 Recoil control & calibration assistant for CS2, Delta Force, Apex Legends,
-Arena Breakout and Rust.
+Arena Breakout.
 
 ▶ Website: https://recoilgod.net
 ▶ Free 3-hour trial (Discord): https://discord.gg/9gwkN55MkP
@@ -79,7 +78,6 @@ CS2      https://recoilgod.net/cs2
 Delta    https://recoilgod.net/delta-force
 Apex     https://recoilgod.net/apex-legends
 Arena    https://recoilgod.net/arena-breakout
-Rust     https://recoilgod.net/rust
 
 No game-memory reading, no code injection, no game-file edits.
 Windows 10 / 11 · English · Türkçe · Русский · 中文
@@ -87,7 +85,7 @@ Windows 10 / 11 · English · Türkçe · Русский · 中文
 
 Türkçe sürüm:
 ```
-CS2, Delta Force, Apex Legends, Arena Breakout ve Rust için tepme kontrolü
+CS2, Delta Force, Apex Legends, Arena Breakout için tepme kontrolü
 ve kalibrasyon asistanı.
 
 ▶ Site: https://recoilgod.net
@@ -102,7 +100,7 @@ ve kalibrasyon asistanı.
 
 Reddit'te doğrudan reklam banlanır. Kural: **önce soruya gerçek cevap yaz**, linki cevabın içine koy.
 
-Hedef subredditler: `r/GlobalOffensive`, `r/apexlegends`, `r/DeltaForceGlobal`, `r/ArenaBreakout`, `r/playrust`, `r/MouseReview`, `r/FPSAimTrainer`
+Hedef subredditler: `r/GlobalOffensive`, `r/apexlegends`, `r/DeltaForceGlobal`, `r/ArenaBreakout`, `r/MouseReview`, `r/FPSAimTrainer`
 
 Örnek (r/GlobalOffensive, "how do I control the AK spray" tipi bir başlığa):
 
@@ -118,7 +116,7 @@ Kurallar:
 ## 4) Discord (kendi sunucun + liste siteleri)
 
 Sunucu tanıtımı:
-> **RecoilGod** — CS2 · Delta Force · Apex · Arena Breakout · Rust için tepme kontrolü ve kalibrasyon.
+> **RecoilGod** — CS2 · Delta Force · Apex · Arena Breakout için tepme kontrolü ve kalibrasyon.
 > 🎁 3 saat ücretsiz deneme (`/trial`)
 > 🌐 https://recoilgod.net
 > 🎬 https://www.youtube.com/@RecoilGodgg
@@ -135,7 +133,7 @@ Listelere ekle (ücretsiz, dofollow link):
 
 Depo görünürlüğü için:
 1. Repo → **About** → Website alanına `https://recoilgod.net`
-2. **Topics**: `cs2`, `counter-strike-2`, `apex-legends`, `delta-force`, `arena-breakout`, `rust`, `recoil-control`, `fps`, `gaming`, `windows`
+2. **Topics**: `cs2`, `counter-strike-2`, `apex-legends`, `delta-force`, `arena-breakout`, `recoil-control`, `fps`, `gaming`, `windows`
 3. README'deki banner + ekran görüntüleri görünür olsun.
 
 ---
