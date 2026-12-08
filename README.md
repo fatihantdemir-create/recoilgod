@@ -68,16 +68,16 @@
 <tr>
 <td width="50%" valign="top">
 
-**🎯 Weapon detection**<br>Recognises the weapon you are holding, so the profile switches with you.
+**Weapon detection**<br>Recognises the weapon you are holding, so the profile switches with you.
 
-**📈 Pattern view**<br>Shows the spray pattern on screen — calibrate by eye instead of by guess.
+**Pattern view**<br>Shows the spray pattern on screen — calibrate by eye instead of by guess.
 
 </td>
 <td width="50%" valign="top">
 
-**🎚️ Live tuning**<br>Adjust control strength while the match is running.
+**Live tuning**<br>Adjust control strength while the match is running.
 
-**💾 Saved presets**<br>One profile per game and weapon, ready next session.
+**Saved presets**<br>One profile per game and weapon, ready next session.
 
 </td>
 </tr>
@@ -96,10 +96,8 @@
 <table>
 <tr><td>
 
-**1.** Join the Discord → **[discord.gg/9gwkN55MkP](https://discord.gg/9gwkN55MkP)**
-**2.** Open the trial channel under the **WELCOME** category
-**3.** Type `/trial`, pick your game (`cs2`, `delta`, `ab`, `apex`)
-**4.** The bot DMs you a **3-hour key** — no card, no signup
+**1.** Join the Discord → **[discord.gg/9gwkN55MkP](https://discord.gg/9gwkN55MkP)**<br>**2.** Open the trial channel under the **WELCOME** category
+**3.** Type `/trial`, pick your game (`cs2`, `delta`, `ab`, `apex`)<br>**4.** The bot DMs you a **3-hour key** — no card, no signup
 
 </td></tr>
 </table>
