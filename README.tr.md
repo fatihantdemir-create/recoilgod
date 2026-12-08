@@ -68,16 +68,16 @@
 <tr>
 <td width="50%" valign="top">
 
-**🎯 Silah tanıma**<br>Elindeki silahı tanır, profil otomatik eşleşir.
+**Silah tanıma**<br>Elindeki silahı tanır, profil otomatik eşleşir.
 
-**📈 Desen görünümü**<br>Tepme desenini ekranda gösterir — tahminle değil gözle kalibre et.
+**Desen görünümü**<br>Tepme desenini ekranda gösterir — tahminle değil gözle kalibre et.
 
 </td>
 <td width="50%" valign="top">
 
-**🎚️ Canlı ayar**<br>Maç sürerken kontrol gücünü değiştir.
+**Canlı ayar**<br>Maç sürerken kontrol gücünü değiştir.
 
-**💾 Kayıtlı profiller**<br>Her oyun ve silah için ayrı profil, sonraki oturumda hazır.
+**Kayıtlı profiller**<br>Her oyun ve silah için ayrı profil, sonraki oturumda hazır.
 
 </td>
 </tr>
@@ -96,10 +96,8 @@
 <table>
 <tr><td>
 
-**1.** Discord'a katıl → **[discord.gg/9gwkN55MkP](https://discord.gg/9gwkN55MkP)**
-**2.** **WELCOME** kategorisindeki deneme kanalını aç
-**3.** `/trial` yaz, oyununu seç (`cs2`, `delta`, `ab`, `apex`)
-**4.** Bot sana **3 saatlik key** gönderir — kart yok, kayıt yok
+**1.** Discord'a katıl → **[discord.gg/9gwkN55MkP](https://discord.gg/9gwkN55MkP)**<br>**2.** **WELCOME** kategorisindeki deneme kanalını aç
+**3.** `/trial` yaz, oyununu seç (`cs2`, `delta`, `ab`, `apex`)<br>**4.** Bot sana **3 saatlik key** gönderir — kart yok, kayıt yok
 
 </td></tr>
 </table>
