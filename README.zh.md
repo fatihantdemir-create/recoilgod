@@ -1,44 +1,61 @@
 <div align="center">
 
-<img src="banner.svg" alt="RecoilGod — 射击游戏后坐力控制与校准助手" width="100%">
+<img src="banner.svg" alt="RecoilGod" width="100%">
+
+<br><br>
+
+[![官网](https://img.shields.io/badge/recoilgod.net-8b3cf0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://recoilgod.net)
+[![Discord](https://img.shields.io/badge/Discord-加入-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/9gwkN55MkP)
+[![YouTube](https://img.shields.io/badge/YouTube-观看-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@RecoilGodgg)
+[![免费试用](https://img.shields.io/badge/免费试用-3_小时-00c853?style=for-the-badge)](https://discord.gg/9gwkN55MkP)
 
 <br>
-
-[![网站](https://img.shields.io/badge/网站-recoilgod.net-a855f7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://recoilgod.net)
-[![Discord](https://img.shields.io/badge/discord-加入-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/9gwkN55MkP)
-[![YouTube](https://img.shields.io/badge/youtube-观看-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@RecoilGodgg)
-[![试用](https://img.shields.io/badge/免费试用-3_小时-00ff41?style=for-the-badge)](https://discord.gg/9gwkN55MkP)
 
 **面向竞技射击游戏的后坐力控制与校准助手。**
 从截图中读取武器弹道，帮助你手动调整压枪手感。
 
-[English](README.md) · [Türkçe](README.tr.md) · [Русский](README.ru.md) · **中文**
+<sub>[English](README.md) · [Türkçe](README.tr.md) · [Русский](README.ru.md) · **中文**</sub>
 
 </div>
 
 ---
 
-## 支持的游戏
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://recoilgod.net/cs2"><img src="media/game_cs2.svg" width="100%" alt="Counter-Strike 2"></a>
+<br><br><b>Counter-Strike 2</b>
+</td>
+<td align="center" width="50%">
+<a href="https://recoilgod.net/delta-force"><img src="media/game_delta.svg" width="100%" alt="Delta Force"></a>
+<br><br><b>Delta Force</b>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://recoilgod.net/apex-legends"><img src="media/game_apex.svg" width="100%" alt="Apex Legends"></a>
+<br><br><b>Apex Legends</b>
+</td>
+<td align="center" width="50%">
+<a href="https://recoilgod.net/arena-breakout"><img src="media/game_ab.svg" width="100%" alt="Arena Breakout"></a>
+<br><br><b>Arena Breakout</b>
+</td>
+</tr>
+</table>
 
-| 游戏 | 页面 |
-| --- | --- |
-| Counter-Strike 2 | [recoilgod.net/cs2](https://recoilgod.net/cs2) |
-| Delta Force | [recoilgod.net/delta-force](https://recoilgod.net/delta-force) |
-| Apex Legends | [recoilgod.net/apex-legends](https://recoilgod.net/apex-legends) |
-| Arena Breakout | [recoilgod.net/arena-breakout](https://recoilgod.net/arena-breakout) |
-| Rust | [recoilgod.net/rust](https://recoilgod.net/rust) |
-
-Windows 10 / 11 · 64-bit · 中文、English、Türkçe、Русский
+<div align="center">
+<sub>Windows 10 / 11 · 64-bit · 中文 · English · Türkçe · Русский</sub>
+</div>
 
 ---
 
-## 实机演示
+## 🎬 实机演示
 
 <div align="center">
 
-[![CS2 与 RecoilGod](https://img.youtube.com/vi/elnOUwZbmSM/hqdefault.jpg)](https://www.youtube.com/watch?v=elnOUwZbmSM)
-[![Delta Force 与 RecoilGod](https://img.youtube.com/vi/khjEHgpOaPs/hqdefault.jpg)](https://www.youtube.com/watch?v=khjEHgpOaPs)
-[![Apex Legends 与 RecoilGod](https://img.youtube.com/vi/ZMb7nItLFxQ/hqdefault.jpg)](https://www.youtube.com/watch?v=ZMb7nItLFxQ)
+<a href="https://www.youtube.com/watch?v=elnOUwZbmSM"><img src="https://img.youtube.com/vi/elnOUwZbmSM/hqdefault.jpg" width="31%" alt="CS2"></a>
+<a href="https://www.youtube.com/watch?v=khjEHgpOaPs"><img src="https://img.youtube.com/vi/khjEHgpOaPs/hqdefault.jpg" width="31%" alt="Delta Force"></a>
+<a href="https://www.youtube.com/watch?v=ZMb7nItLFxQ"><img src="https://img.youtube.com/vi/ZMb7nItLFxQ/hqdefault.jpg" width="31%" alt="Apex Legends"></a>
 
 ▶ **[在 YouTube 观看全部视频](https://www.youtube.com/@RecoilGodgg)**
 
@@ -46,46 +63,85 @@ Windows 10 / 11 · 64-bit · 中文、English、Türkçe、Русский
 
 ---
 
-## 功能
+## ✨ 功能
 
-| | 功能 | 说明 |
-| --- | --- | --- |
-| 🎯 | **武器识别** | 识别当前手持武器。 |
-| 📈 | **弹道视图** | 显示弹道，便于可视化校准。 |
-| 🎚️ | **实时调整** | 游戏中随时调整压枪强度。 |
-| 💾 | **预设配置** | 每个游戏、每把武器独立配置。 |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- ✅ 不读取游戏内存
-- ✅ 不注入代码
-- ✅ 不修改游戏文件
-- ✅ 一个授权，支持全部游戏
+**🎯 武器识别**
+识别当前手持武器，自动切换配置。
+
+**📈 弹道视图**
+在屏幕上显示弹道，用眼睛校准而不是靠猜。
+
+</td>
+<td width="50%" valign="top">
+
+**🎚️ 实时调整**
+对局进行中也能调整压枪强度。
+
+**💾 预设配置**
+每个游戏、每把武器独立配置，下次直接可用。
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+✅ 不读取游戏内存 &nbsp;·&nbsp; ✅ 不注入代码 &nbsp;·&nbsp; ✅ 不修改游戏文件 &nbsp;·&nbsp; ✅ 一个授权，全部游戏
+
+</div>
 
 ---
 
-## 3 小时免费试用
+## 🎁 3 小时免费试用
 
-1. 加入 Discord：**https://discord.gg/9gwkN55MkP**
-2. 打开 **WELCOME** 分类下的试用频道。
-3. 输入 `/trial`，选择游戏（`cs2`、`delta`、`ab`、`apex`、`rust`），机器人会私信你一个 **3 小时密钥**。
+<table>
+<tr><td>
 
-无需银行卡，无需注册。先试再买。
-套餐与支付页面在官网上：**[recoilgod.net](https://recoilgod.net)**
+**1.** 加入 Discord → **[discord.gg/9gwkN55MkP](https://discord.gg/9gwkN55MkP)**
+**2.** 打开 **WELCOME** 分类下的试用频道
+**3.** 输入 `/trial`，选择游戏（`cs2`、`delta`、`ab`、`apex`）
+**4.** 机器人会私信你一个 **3 小时密钥** — 无需银行卡，无需注册
+
+</td></tr>
+</table>
+
+套餐、支付和下载都在官网 → **[recoilgod.net](https://recoilgod.net)**
 
 ---
 
-## 常见问题
+## ❓ 常见问题
 
-**这是外挂吗？**
+<details>
+<summary><b>这是外挂吗？</b></summary>
+
 RecoilGod 是一款辅助工具，帮助*你*训练压枪手感。它不读取游戏内存、不注入代码、不修改游戏文件。请遵守你所玩游戏的规则使用。
 
-**真的有免费试用吗？**
-有——通过 Discord 机器人获取 3 小时密钥，无需任何支付信息。
+</details>
 
-**支持哪些 Windows 版本？**
-Windows 10 和 11，64 位。
+<details>
+<summary><b>试用真的免费吗？</b></summary>
 
-**遇到问题 / 退款咨询。**
-最快的方式是 Discord：**https://discord.gg/9gwkN55MkP**。邮箱：**support@recoilgod.net**
+是的。Discord 机器人直接发送 3 小时密钥，不需要支付信息或账号。
+
+</details>
+
+<details>
+<summary><b>支持哪些 Windows 版本？</b></summary>
+
+Windows 10 和 Windows 11，64 位。
+
+</details>
+
+<details>
+<summary><b>在哪里获得帮助？</b></summary>
+
+最快是 Discord：**[discord.gg/9gwkN55MkP](https://discord.gg/9gwkN55MkP)**。邮箱：**support@recoilgod.net**
+
+</details>
 
 ---
 
@@ -98,10 +154,13 @@ Windows 10 和 11，64 位。
 [Delta Force](https://recoilgod.net/delta-force) ·
 [Apex Legends](https://recoilgod.net/apex-legends) ·
 [Arena Breakout](https://recoilgod.net/arena-breakout) ·
-[Rust](https://recoilgod.net/rust) ·
 [Discord](https://discord.gg/9gwkN55MkP) ·
 [YouTube](https://www.youtube.com/@RecoilGodgg)
 
-<sub>本仓库是 RecoilGod 项目的官方公开页面。安装程序仅通过 <a href="https://recoilgod.net">recoilgod.net</a> 分发。</sub>
+<br>
+
+<img src="logo.png" width="56" alt="RecoilGod">
+
+<sub>RecoilGod 项目的官方公开页面。安装程序仅通过 <a href="https://recoilgod.net">recoilgod.net</a> 分发。</sub>
 
 </div>
