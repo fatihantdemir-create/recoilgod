@@ -1,91 +1,147 @@
 <div align="center">
 
-<img src="banner.svg" alt="RecoilGod — recoil control and calibration assistant for FPS games" width="100%">
+<img src="banner.svg" alt="RecoilGod" width="100%">
+
+<br><br>
+
+[![Website](https://img.shields.io/badge/recoilgod.net-8b3cf0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://recoilgod.net)
+[![Discord](https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/9gwkN55MkP)
+[![YouTube](https://img.shields.io/badge/YouTube-watch-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@RecoilGodgg)
+[![Free trial](https://img.shields.io/badge/free_trial-3_hours-00c853?style=for-the-badge)](https://discord.gg/9gwkN55MkP)
 
 <br>
-
-[![Website](https://img.shields.io/badge/website-recoilgod.net-a855f7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://recoilgod.net)
-[![Discord](https://img.shields.io/badge/discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/9gwkN55MkP)
-[![YouTube](https://img.shields.io/badge/youtube-watch-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@RecoilGodgg)
-[![Trial](https://img.shields.io/badge/free_trial-3_hours-00ff41?style=for-the-badge)](https://discord.gg/9gwkN55MkP)
 
 **Recoil control and calibration assistant for competitive shooters.**
 It reads your weapon pattern from a screenshot and helps you tune your recoil control manually.
 
-**English** · [Türkçe](README.tr.md) · [Русский](README.ru.md) · [中文](README.zh.md)
+<sub>**English** · [Türkçe](README.tr.md) · [Русский](README.ru.md) · [中文](README.zh.md)</sub>
 
 </div>
 
 ---
 
-## Supported games
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://recoilgod.net/cs2"><img src="media/game_cs2.svg" width="100%" alt="Counter-Strike 2"></a>
+<br><br><b>Counter-Strike 2</b>
+</td>
+<td align="center" width="50%">
+<a href="https://recoilgod.net/delta-force"><img src="media/game_delta.svg" width="100%" alt="Delta Force"></a>
+<br><br><b>Delta Force</b>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://recoilgod.net/apex-legends"><img src="media/game_apex.svg" width="100%" alt="Apex Legends"></a>
+<br><br><b>Apex Legends</b>
+</td>
+<td align="center" width="50%">
+<a href="https://recoilgod.net/arena-breakout"><img src="media/game_ab.svg" width="100%" alt="Arena Breakout"></a>
+<br><br><b>Arena Breakout</b>
+</td>
+</tr>
+</table>
 
-| Game | Page |
-| --- | --- |
-| Counter-Strike 2 | [recoilgod.net/cs2](https://recoilgod.net/cs2) |
-| Delta Force | [recoilgod.net/delta-force](https://recoilgod.net/delta-force) |
-| Apex Legends | [recoilgod.net/apex-legends](https://recoilgod.net/apex-legends) |
-| Arena Breakout | [recoilgod.net/arena-breakout](https://recoilgod.net/arena-breakout) |
-| Rust | [recoilgod.net/rust](https://recoilgod.net/rust) |
-
-Windows 10 / 11 · 64-bit · English, Türkçe, Русский, 中文
+<div align="center">
+<sub>Windows 10 / 11 · 64-bit · English · Türkçe · Русский · 中文</sub>
+</div>
 
 ---
 
-## See it in action
+## 🎬 See it in action
 
 <div align="center">
 
-[![CS2 with RecoilGod](https://img.youtube.com/vi/elnOUwZbmSM/hqdefault.jpg)](https://www.youtube.com/watch?v=elnOUwZbmSM)
-[![Delta Force with RecoilGod](https://img.youtube.com/vi/khjEHgpOaPs/hqdefault.jpg)](https://www.youtube.com/watch?v=khjEHgpOaPs)
-[![Apex Legends with RecoilGod](https://img.youtube.com/vi/ZMb7nItLFxQ/hqdefault.jpg)](https://www.youtube.com/watch?v=ZMb7nItLFxQ)
+<a href="https://www.youtube.com/watch?v=elnOUwZbmSM"><img src="https://img.youtube.com/vi/elnOUwZbmSM/hqdefault.jpg" width="31%" alt="CS2"></a>
+<a href="https://www.youtube.com/watch?v=khjEHgpOaPs"><img src="https://img.youtube.com/vi/khjEHgpOaPs/hqdefault.jpg" width="31%" alt="Delta Force"></a>
+<a href="https://www.youtube.com/watch?v=ZMb7nItLFxQ"><img src="https://img.youtube.com/vi/ZMb7nItLFxQ/hqdefault.jpg" width="31%" alt="Apex Legends"></a>
 
-▶ **[Full video playlist on YouTube](https://www.youtube.com/@RecoilGodgg)**
+▶ **[Watch the full playlist on YouTube](https://www.youtube.com/@RecoilGodgg)**
 
 </div>
 
 ---
 
-## What it does
+## ✨ What it does
 
-| | Feature | Detail |
-| --- | --- | --- |
-| 🎯 | **Weapon detection** | Recognises the weapon you are holding. |
-| 📈 | **Pattern view** | Shows the spray pattern so you can calibrate it visually. |
-| 🎚️ | **Live tuning** | Adjust control strength while you play. |
-| 💾 | **Saved presets** | One profile per game and weapon. |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- ✅ No game-memory reading
-- ✅ No code injection
-- ✅ No game-file edits
-- ✅ One license, all supported games
+**🎯 Weapon detection**
+Recognises the weapon you are holding, so the profile switches with you.
+
+**📈 Pattern view**
+Shows the spray pattern on screen — calibrate by eye instead of by guess.
+
+</td>
+<td width="50%" valign="top">
+
+**🎚️ Live tuning**
+Adjust control strength while the match is running.
+
+**💾 Saved presets**
+One profile per game and weapon, ready next session.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+✅ No game-memory reading &nbsp;·&nbsp; ✅ No code injection &nbsp;·&nbsp; ✅ No game-file edits &nbsp;·&nbsp; ✅ One license, every game
+
+</div>
 
 ---
 
-## Get a 3-hour free trial
+## 🎁 Free 3-hour trial
 
-1. Join the Discord: **https://discord.gg/9gwkN55MkP**
-2. Open the trial channel under the **WELCOME** category.
-3. Type `/trial`, pick your game (`cs2`, `delta`, `ab`, `apex`, `rust`) and the bot DMs you a **3-hour key**.
+<table>
+<tr><td>
 
-No card, no signup. Test it before you buy.
-Plans and checkout are on the site: **[recoilgod.net](https://recoilgod.net)**
+**1.** Join the Discord → **[discord.gg/9gwkN55MkP](https://discord.gg/9gwkN55MkP)**
+**2.** Open the trial channel under the **WELCOME** category
+**3.** Type `/trial`, pick your game (`cs2`, `delta`, `ab`, `apex`)
+**4.** The bot DMs you a **3-hour key** — no card, no signup
+
+</td></tr>
+</table>
+
+Plans, payment and downloads live on the site → **[recoilgod.net](https://recoilgod.net)**
 
 ---
 
-## FAQ
+## ❓ FAQ
 
-**Is it a cheat?**
+<details>
+<summary><b>Is this a cheat?</b></summary>
+
 RecoilGod is an assistive tool that helps *you* train recoil control. It does not read game memory, inject code or modify game files. Use it according to the rules of the game you play.
 
-**Is there really a free trial?**
-Yes — a 3-hour key from the Discord bot, no payment details needed.
+</details>
 
-**Which Windows versions?**
-Windows 10 and 11, 64-bit.
+<details>
+<summary><b>Is the trial really free?</b></summary>
 
-**I have a problem / I want a refund question answered.**
-Discord is the fastest way: **https://discord.gg/9gwkN55MkP**. Email: **support@recoilgod.net**
+Yes. The Discord bot sends a 3-hour key without asking for payment details or an account.
+
+</details>
+
+<details>
+<summary><b>Which Windows versions are supported?</b></summary>
+
+Windows 10 and Windows 11, 64-bit.
+
+</details>
+
+<details>
+<summary><b>Where do I get help?</b></summary>
+
+Discord is fastest: **[discord.gg/9gwkN55MkP](https://discord.gg/9gwkN55MkP)**. Email: **support@recoilgod.net**
+
+</details>
 
 ---
 
@@ -98,10 +154,13 @@ Discord is the fastest way: **https://discord.gg/9gwkN55MkP**. Email: **support@
 [Delta Force](https://recoilgod.net/delta-force) ·
 [Apex Legends](https://recoilgod.net/apex-legends) ·
 [Arena Breakout](https://recoilgod.net/arena-breakout) ·
-[Rust](https://recoilgod.net/rust) ·
 [Discord](https://discord.gg/9gwkN55MkP) ·
 [YouTube](https://www.youtube.com/@RecoilGodgg)
 
-<sub>This repository is the official public page for the RecoilGod project. Installers are distributed only through <a href="https://recoilgod.net">recoilgod.net</a>.</sub>
+<br>
+
+<img src="logo.png" width="56" alt="RecoilGod">
+
+<sub>Official public page of the RecoilGod project. Installers are distributed only through <a href="https://recoilgod.net">recoilgod.net</a>.</sub>
 
 </div>
