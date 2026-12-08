@@ -11,8 +11,7 @@
 
 <br>
 
-**Rekabetçi nişancı oyunları için tepme kontrolü ve kalibrasyon asistanı.**
-Silah desenini ekran görüntüsünden okur, tepme kontrolünü elle ayarlamana yardım eder.
+**Rekabetçi nişancı oyunları için tepme kontrolü ve kalibrasyon asistanı.**<br>Silah desenini ekran görüntüsünden okur, tepme kontrolünü elle ayarlamana yardım eder.
 
 <sub>[English](README.md) · **Türkçe** · [Русский](README.ru.md) · [中文](README.zh.md)</sub>
 
@@ -69,20 +68,16 @@ Silah desenini ekran görüntüsünden okur, tepme kontrolünü elle ayarlamana 
 <tr>
 <td width="50%" valign="top">
 
-**🎯 Silah tanıma**
-Elindeki silahı tanır, profil otomatik eşleşir.
+**🎯 Silah tanıma**<br>Elindeki silahı tanır, profil otomatik eşleşir.
 
-**📈 Desen görünümü**
-Tepme desenini ekranda gösterir — tahminle değil gözle kalibre et.
+**📈 Desen görünümü**<br>Tepme desenini ekranda gösterir — tahminle değil gözle kalibre et.
 
 </td>
 <td width="50%" valign="top">
 
-**🎚️ Canlı ayar**
-Maç sürerken kontrol gücünü değiştir.
+**🎚️ Canlı ayar**<br>Maç sürerken kontrol gücünü değiştir.
 
-**💾 Kayıtlı profiller**
-Her oyun ve silah için ayrı profil, sonraki oturumda hazır.
+**💾 Kayıtlı profiller**<br>Her oyun ve silah için ayrı profil, sonraki oturumda hazır.
 
 </td>
 </tr>
