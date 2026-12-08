@@ -69,19 +69,7 @@ Windows 10 / 11 · 64-bit · Русский, English, Türkçe, 中文
 3. Напишите `/trial`, выберите игру (`cs2`, `delta`, `ab`, `apex`, `rust`) — бот пришлёт **ключ на 3 часа**.
 
 Без карты и регистрации. Сначала проверьте.
-
----
-
-## Цены
-
-| Тариф | TRY | USD | В день |
-| --- | --- | --- | --- |
-| 1 день | ₺89 | $3 | — |
-| 7 дней | ₺429 | $10 | ~$1,43 |
-| 30 дней | ₺1 049 | $25 | ~$0,83 |
-
-Оплата картой или криптовалютой (USDT, TRX и другие).
-Подробнее: **[recoilgod.net/pay](https://recoilgod.net/pay)**
+Тарифы и оплата — на сайте: **[recoilgod.net](https://recoilgod.net)**
 
 ---
 
@@ -111,7 +99,6 @@ Windows 10 и 11, 64-bit.
 [Apex Legends](https://recoilgod.net/apex-legends) ·
 [Arena Breakout](https://recoilgod.net/arena-breakout) ·
 [Rust](https://recoilgod.net/rust) ·
-[Цены](https://recoilgod.net/pay) ·
 [Discord](https://discord.gg/9gwkN55MkP) ·
 [YouTube](https://www.youtube.com/@RecoilGodgg)
 
