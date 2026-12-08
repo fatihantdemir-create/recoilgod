@@ -69,7 +69,7 @@ Windows 10 / 11 · 64-bit · Türkçe, English, Русский, 中文
 3. `/trial` yaz, oyununu seç (`cs2`, `delta`, `ab`, `apex`, `rust`) — bot sana **3 saatlik key** gönderir.
 
 Kart yok, kayıt yok. Satın almadan önce dene.
-Paketler ve ödeme sayfası sitede: **[recoilgod.net/pay](https://recoilgod.net/pay)**
+Paketler ve ödeme sayfası sitede: **[recoilgod.net](https://recoilgod.net)**
 
 ---
 
@@ -99,7 +99,6 @@ En hızlı yol Discord: **https://discord.gg/9gwkN55MkP**. E-posta: **support@re
 [Apex Legends](https://recoilgod.net/apex-legends) ·
 [Arena Breakout](https://recoilgod.net/arena-breakout) ·
 [Rust](https://recoilgod.net/rust) ·
-[Fiyatlar](https://recoilgod.net/pay) ·
 [Discord](https://discord.gg/9gwkN55MkP) ·
 [YouTube](https://www.youtube.com/@RecoilGodgg)
 
