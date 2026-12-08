@@ -11,8 +11,7 @@
 
 <br>
 
-**Recoil control and calibration assistant for competitive shooters.**
-It reads your weapon pattern from a screenshot and helps you tune your recoil control manually.
+**Recoil control and calibration assistant for competitive shooters.**<br>It reads your weapon pattern from a screenshot and helps you tune your recoil control manually.
 
 <sub>**English** · [Türkçe](README.tr.md) · [Русский](README.ru.md) · [中文](README.zh.md)</sub>
 
@@ -69,20 +68,16 @@ It reads your weapon pattern from a screenshot and helps you tune your recoil co
 <tr>
 <td width="50%" valign="top">
 
-**🎯 Weapon detection**
-Recognises the weapon you are holding, so the profile switches with you.
+**🎯 Weapon detection**<br>Recognises the weapon you are holding, so the profile switches with you.
 
-**📈 Pattern view**
-Shows the spray pattern on screen — calibrate by eye instead of by guess.
+**📈 Pattern view**<br>Shows the spray pattern on screen — calibrate by eye instead of by guess.
 
 </td>
 <td width="50%" valign="top">
 
-**🎚️ Live tuning**
-Adjust control strength while the match is running.
+**🎚️ Live tuning**<br>Adjust control strength while the match is running.
 
-**💾 Saved presets**
-One profile per game and weapon, ready next session.
+**💾 Saved presets**<br>One profile per game and weapon, ready next session.
 
 </td>
 </tr>
