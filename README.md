@@ -69,19 +69,7 @@ Windows 10 / 11 · 64-bit · English, Türkçe, Русский, 中文
 3. Type `/trial`, pick your game (`cs2`, `delta`, `ab`, `apex`, `rust`) and the bot DMs you a **3-hour key**.
 
 No card, no signup. Test it before you buy.
-
----
-
-## Pricing
-
-| Plan | TRY | USD | Per day |
-| --- | --- | --- | --- |
-| 1 day | ₺89 | $3 | — |
-| 7 days | ₺429 | $10 | ~₺61 / $1.43 |
-| 30 days | ₺1,049 | $25 | ~₺35 / $0.83 |
-
-Pay with card or crypto (USDT, TRX and more).
-Full details: **[recoilgod.net/pay](https://recoilgod.net/pay)**
+Plans and checkout are on the site: **[recoilgod.net](https://recoilgod.net)**
 
 ---
 
@@ -111,7 +99,6 @@ Discord is the fastest way: **https://discord.gg/9gwkN55MkP**. Email: **support@
 [Apex Legends](https://recoilgod.net/apex-legends) ·
 [Arena Breakout](https://recoilgod.net/arena-breakout) ·
 [Rust](https://recoilgod.net/rust) ·
-[Pricing](https://recoilgod.net/pay) ·
 [Discord](https://discord.gg/9gwkN55MkP) ·
 [YouTube](https://www.youtube.com/@RecoilGodgg)
 
