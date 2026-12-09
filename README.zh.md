@@ -46,6 +46,9 @@
 <sub>Windows 10 / 11 · 64-bit · 中文 · English · Türkçe · Русский</sub>
 </div>
 
+**在找 CS2 宏、CS2 脚本或无后坐力（no recoil）工具？**
+RecoilGod 同样支持 Delta Force、Apex Legends 和 Arena Breakout —— 一个授权即可。
+
 ---
 
 ## 🎬 实机演示
@@ -135,6 +138,19 @@ Windows 10 和 Windows 11，64 位。
 最快是 Discord：**[discord.gg/9gwkN55MkP](https://discord.gg/9gwkN55MkP)**。邮箱：**support@recoilgod.net**
 
 </details>
+
+---
+
+## 🔍 常见搜索
+
+| 搜索词 | 对应页面 |
+| --- | --- |
+| cs2 macro | [recoilgod.net/cs2](https://recoilgod.net/cs2) |
+| cs2 script | [recoilgod.net/cs2](https://recoilgod.net/cs2) |
+| cs2 no recoil | [recoilgod.net/cs2](https://recoilgod.net/cs2) |
+| delta force macro / script / no recoil | [recoilgod.net/delta-force](https://recoilgod.net/delta-force) |
+| apex legends macro / script / no recoil | [recoilgod.net/apex-legends](https://recoilgod.net/apex-legends) |
+| arena breakout macro / script / no recoil | [recoilgod.net/arena-breakout](https://recoilgod.net/arena-breakout) |
 
 ---
 
