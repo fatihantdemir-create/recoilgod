@@ -46,6 +46,9 @@
 <sub>Windows 10 / 11 · 64-bit · Русский · English · Türkçe · 中文</sub>
 </div>
 
+**Ищете макрос для CS2, скрипт для CS2 или программу без отдачи (no recoil)?**
+RecoilGod так же работает с Delta Force, Apex Legends и Arena Breakout — одна лицензия.
+
 ---
 
 ## 🎬 Посмотрите в деле
@@ -135,6 +138,19 @@ Windows 10 и Windows 11, 64-bit.
 Быстрее всего в Discord: **[discord.gg/9gwkN55MkP](https://discord.gg/9gwkN55MkP)**. Почта: **support@recoilgod.net**
 
 </details>
+
+---
+
+## 🔍 Что чаще всего ищут
+
+| Запрос | Куда ведёт |
+| --- | --- |
+| cs2 macro | [recoilgod.net/cs2](https://recoilgod.net/cs2) |
+| cs2 script | [recoilgod.net/cs2](https://recoilgod.net/cs2) |
+| cs2 no recoil | [recoilgod.net/cs2](https://recoilgod.net/cs2) |
+| delta force macro / script / no recoil | [recoilgod.net/delta-force](https://recoilgod.net/delta-force) |
+| apex legends macro / script / no recoil | [recoilgod.net/apex-legends](https://recoilgod.net/apex-legends) |
+| arena breakout macro / script / no recoil | [recoilgod.net/arena-breakout](https://recoilgod.net/arena-breakout) |
 
 ---
 
