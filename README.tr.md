@@ -22,21 +22,21 @@
 <table>
 <tr>
 <td align="center" width="50%">
-<a href="https://recoilgod.net/cs2"><img src="media/game_cs2.svg" width="100%" alt="Counter-Strike 2"></a>
+<a href="https://recoilgod.net/cs2"><img src="media/game_cs2_v2.svg" width="100%" alt="Counter-Strike 2"></a>
 <br><br><b>Counter-Strike 2</b>
 </td>
 <td align="center" width="50%">
-<a href="https://recoilgod.net/delta-force"><img src="media/game_delta.svg" width="100%" alt="Delta Force"></a>
+<a href="https://recoilgod.net/delta-force"><img src="media/game_delta_v2.svg" width="100%" alt="Delta Force"></a>
 <br><br><b>Delta Force</b>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://recoilgod.net/apex-legends"><img src="media/game_apex.svg" width="100%" alt="Apex Legends"></a>
+<a href="https://recoilgod.net/apex-legends"><img src="media/game_apex_v2.svg" width="100%" alt="Apex Legends"></a>
 <br><br><b>Apex Legends</b>
 </td>
 <td align="center" width="50%">
-<a href="https://recoilgod.net/arena-breakout"><img src="media/game_ab.svg" width="100%" alt="Arena Breakout"></a>
+<a href="https://recoilgod.net/arena-breakout"><img src="media/game_ab_v2.svg" width="100%" alt="Arena Breakout"></a>
 <br><br><b>Arena Breakout</b>
 </td>
 </tr>
