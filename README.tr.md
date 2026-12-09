@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="RecoilGod" width="100%">
+<img src="banner_v2.svg" alt="RecoilGod" width="100%">
 
 <br><br>
 
